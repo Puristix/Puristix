@@ -45,10 +45,3 @@
     </td>
   </tr>
 </table>
-<table align="center">
-  <tr>
-    <!-- First Box (Jet Black) -->
-    <td bgcolor="#1a1a1a" align="center">
-      <a href="https://www.decomytree.org/t/fxNxaz/">deco my tree !! ^^ </a>
-    </td>
-    
